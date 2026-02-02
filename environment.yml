@@ -1,0 +1,12 @@
+name: rise-environment
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - numpy
+  - matplotlib
+  - pytorch
+  - pandas
+  - bokeh
+  - rise
+  - tinycss2<1.5
